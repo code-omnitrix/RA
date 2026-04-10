@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --scrollbar-bg: #1a1a1a;
+  --scrollbar-thumb: #3a3a3a;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #0d0d0d;
+  color: #f5f5f5;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--scrollbar-bg); }
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: #555; }
+
+/* Markdown prose overrides */
+.prose { color: #e5e5e5; max-width: none; }
+.prose h1, .prose h2, .prose h3 { color: #f5f5f5; margin-top: 1.25em; }
+.prose code {
+  background: #2a2a2a;
+  color: #d97706;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-size: 0.875em;
+}
+.prose pre {
+  background: #1a1a1a !important;
+  border: 1px solid #333;
+  border-radius: 8px;
+}
+.prose pre code { background: transparent; color: #e5e5e5; }
+.prose a { color: #d97706; }
+.prose a:hover { color: #b45309; }
+.prose blockquote { border-left-color: #d97706; color: #a3a3a3; }
+.prose hr { border-color: #333; }
+.prose strong { color: #f5f5f5; }
+.prose table { border-color: #333; }
+.prose th { background: #1a1a1a; }
+
+/* Streaming cursor */
+.streaming-cursor::after {
+  content: '▋';
+  animation: blink 1s step-end infinite;
+  opacity: 0.7;
+}
+@keyframes blink {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 0; }
+}
+
+/* SSE event pulse */
+.agent-pulse {
+  animation: agentPulse 1.5s ease-in-out infinite;
+}
+@keyframes agentPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}

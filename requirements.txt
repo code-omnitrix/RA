@@ -1,0 +1,33 @@
+# ── Core ─────────────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.9
+pymupdf>=1.24.0          # PDF text extraction for document upload
+httpx>=0.27.0
+
+# ── LangChain + OpenRouter ────────────────────────────────────────────────────
+# OpenRouter is OpenAI-API-compatible; langchain-openai connects to it directly.
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-openai>=0.1.8
+openai>=1.30.0          # underlying SDK used by langchain-openai
+
+# ── Embeddings (optional — mock is used by default) ───────────────────────────
+voyageai>=0.2.3         # only needed if EMBEDDING_PROVIDER=voyage
+
+# ── Vector DB (optional — mock is used by default) ────────────────────────────
+pinecone-client>=4.1.0  # only needed if VECTOR_DB_PROVIDER=pinecone
+
+# ── Web search (optional) ─────────────────────────────────────────────────────
+tavily-python>=0.3.3    # only needed if TAVILY_API_KEY is set
+
+# ── Observability (optional) ──────────────────────────────────────────────────
+langfuse>=2.36.0
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=8.2.1
+pytest-asyncio>=0.23.7
+httpx>=0.27.0
