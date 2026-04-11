@@ -139,7 +139,7 @@ Applied **around every agent iteration**:
 ### 1. Clone and configure environment
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/code-omnitrix/RA.git
 cd RA
 
 # Copy the example config
