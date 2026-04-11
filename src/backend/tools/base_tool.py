@@ -1,4 +1,4 @@
-"""Abstract base class for all ARIA tools."""
+"""Abstract base class for all RA 1 Research Assistant One tools."""
 from __future__ import annotations
 
 from abc import ABC, abstractmethod

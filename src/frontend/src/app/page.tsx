@@ -9,7 +9,6 @@ import RightPanel from '@/components/RightPanel';
 import ChatMessage from '@/components/ChatMessage';
 import ChatInput from '@/components/ChatInput';
 import AgentActivityPanel from '@/components/AgentActivityPanel';
-import { v4 as uuidv4 } from 'uuid';
 
 // Inline tiny uuid shim if not installed
 function uid() {
@@ -152,8 +151,8 @@ export default function HomePage() {
         {/* Header */}
         <header className="flex items-center justify-between px-6 py-3 border-b border-border bg-surface/50 backdrop-blur-sm">
           <div className="flex items-center gap-3">
-            <h1 className="text-sm font-semibold text-text-primary">ARIA</h1>
-            <span className="text-xs text-text-muted">Agentic Research Intelligence Assistant</span>
+            <h1 className="text-sm font-semibold text-text-primary">RA 1</h1>
+            <span className="text-xs text-text-muted">Research Assistant One</span>
           </div>
           {isStreaming && (
             <div className="flex items-center gap-2">
@@ -168,14 +167,15 @@ export default function HomePage() {
           {messages.length === 0 ? (
             <div className="flex flex-col items-center justify-center h-full gap-6 px-8">
               <div className="w-16 h-16 rounded-2xl bg-accent/10 border border-accent/20 flex items-center justify-center">
-                <span className="text-3xl font-bold text-accent">A</span>
+                <span className="text-3xl font-bold text-accent">R</span>
               </div>
               <div className="text-center space-y-2">
                 <h2 className="text-xl font-semibold text-text-primary">
-                  Welcome to ARIA
+                  Welcome to RA 1
                 </h2>
                 <p className="text-sm text-text-secondary max-w-md">
-                  Your agentic research assistant. Ask questions, request research,
+                  RA 1 Research Assistant One helps with research, questions, and planning.
+                  Ask questions, request research,
                   or let me build a step-by-step execution plan for complex tasks.
                 </p>
               </div>

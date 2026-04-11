@@ -26,9 +26,9 @@ export default function Sidebar() {
         {sidebarOpen && (
           <div className="flex items-center gap-2">
             <div className="w-7 h-7 rounded-lg bg-accent flex items-center justify-center text-white font-bold text-sm">
-              A
+              R
             </div>
-            <span className="font-semibold text-text-primary text-sm tracking-wide">ARIA</span>
+            <span className="font-semibold text-text-primary text-sm tracking-wide">RA 1</span>
           </div>
         )}
         <button
@@ -86,7 +86,7 @@ export default function Sidebar() {
       <div className="px-3 py-3 border-t border-border">
         {sidebarOpen && (
           <p className="text-xs text-text-muted text-center">
-            ARIA v1.0 · Research Assistant
+            RA 1 v1.0 · Research Assistant One
           </p>
         )}
       </div>

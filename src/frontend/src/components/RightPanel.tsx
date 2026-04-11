@@ -109,7 +109,7 @@ export default function RightPanel({ onExecutePlan, isExecuting }: Props) {
           <div>
             {!currentPlan ? (
               <p className="text-xs text-text-muted text-center py-8">
-                Ask ARIA to build or design something to see a plan here.
+                Ask RA 1 to build or design something to see a plan here.
               </p>
             ) : (
               <PlanView

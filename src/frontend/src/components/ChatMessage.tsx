@@ -4,6 +4,8 @@ import React, { useEffect, useRef } from 'react';
 import { clsx } from 'clsx';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import remarkMath from 'remark-math';
+import rehypeKatex from 'rehype-katex';
 import { User, Cpu } from 'lucide-react';
 import { ChatMessage as ChatMessageType } from '@/types';
 import CitationCard from './CitationCard';
@@ -55,7 +57,10 @@ export default function ChatMessage({ message, onExecutePlan, isExecuting, onFaq
             <p className="text-sm leading-relaxed">{message.content}</p>
           ) : (
             <div className="prose prose-sm max-w-none">
-              <ReactMarkdown remarkPlugins={[remarkGfm]}>
+              <ReactMarkdown
+                remarkPlugins={[remarkGfm, remarkMath]}
+                rehypePlugins={[rehypeKatex]}
+              >
                 {message.content || ''}
               </ReactMarkdown>
               {message.isStreaming && (

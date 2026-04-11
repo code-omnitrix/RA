@@ -49,6 +49,22 @@ body {
 .prose strong { color: #f5f5f5; }
 .prose table { border-color: #333; }
 .prose th { background: #1a1a1a; }
+.prose .katex {
+  color: #f5f5f5;
+  font-size: 1em;
+}
+.prose .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.35rem 0;
+  margin: 1rem 0;
+}
+.prose .katex-display::-webkit-scrollbar {
+  height: 4px;
+}
+.prose .katex-display::-webkit-scrollbar-thumb {
+  background: #444;
+}
 
 /* Streaming cursor */
 .streaming-cursor::after {

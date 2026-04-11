@@ -73,7 +73,7 @@ class _UniversalAPIClient:
         if "openrouter.ai" in api_base.lower():
             headers = {
                 "HTTP-Referer": "http://localhost:3000",
-                "X-Title": "ARIA Research Assistant",
+                "X-Title": "RA 1 Research Assistant One",
             }
 
         self._llm = ChatOpenAI(
@@ -141,7 +141,7 @@ class _MockClient:
             '"dependencies": [], "estimated_minutes": 10}]}'
         ),
         "default": (
-            "This is a mock response from ARIA. "
+            "This is a mock response from RA 1 Research Assistant One. "
             "Set LLM_API_KEY and LLM_API_BASE in your .env to use real models."
         ),
     }

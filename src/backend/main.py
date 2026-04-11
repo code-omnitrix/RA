@@ -1,5 +1,5 @@
 """
-ARIA FastAPI server.
+RA 1 Research Assistant One FastAPI server.
 Run: uvicorn src.backend.main:app --reload
 """
 from __future__ import annotations
@@ -35,15 +35,15 @@ async def lifespan(app: FastAPI):
     # Seed mock vector store with sample data on startup
     store = get_vector_store()
     await store.seed_sample_data()
-    logger.info("ARIA started — vector store seeded")
+    logger.info("RA 1 Research Assistant One started — vector store seeded")
     yield
-    logger.info("ARIA shutting down")
+    logger.info("RA 1 Research Assistant One shutting down")
 
 
 # ── App factory ───────────────────────────────────────────────────────────────
 
 app = FastAPI(
-    title="ARIA – Agentic Research Intelligence Assistant",
+    title="RA 1 Research Assistant One",
     version="1.0.0",
     lifespan=lifespan,
 )

@@ -17,7 +17,7 @@ from .base_agent import BaseAgent
 
 logger = logging.getLogger(__name__)
 
-_PLANNER_SYSTEM = """You are ARIA's Planner Agent. Convert the user's goal into an efficient, dependency-aware execution plan.
+_PLANNER_SYSTEM = """You are RA 1 Research Assistant One's Planner Agent. Convert the user's goal into an efficient, dependency-aware execution plan.
 
 OUTPUT — return ONLY this JSON (no markdown fences, no explanation):
 {

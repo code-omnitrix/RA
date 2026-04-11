@@ -17,7 +17,7 @@ from .base_agent import BaseAgent
 
 logger = logging.getLogger(__name__)
 
-_CRITIC_SYSTEM = """You are ARIA's Critic Agent — an adversarial verifier. Your mission is to protect users from hallucinations, unsupported claims, and poor reasoning. Be thorough, not lenient.
+_CRITIC_SYSTEM = """You are RA 1 Research Assistant One's Critic Agent — an adversarial verifier. Your mission is to protect users from hallucinations, unsupported claims, and poor reasoning. Be thorough, not lenient.
 
 OUTPUT — return ONLY this JSON (no markdown fences, no explanation):
 {

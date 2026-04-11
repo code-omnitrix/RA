@@ -1,4 +1,4 @@
-# ARIA — Agentic Research Intelligence Assistant
+# RA 1 Research Assistant One
 
 ## Quick Start
 

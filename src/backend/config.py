@@ -1,5 +1,5 @@
 """
-ARIA – Agentic Research Intelligence Assistant
+RA 1 Research Assistant One
 Central configuration via pydantic-settings.
 All secrets are loaded from environment variables / .env file.
 """

@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
+import 'katex/dist/katex.min.css';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'ARIA — Agentic Research Intelligence Assistant',
-  description: 'Production-grade multi-agent research assistant with deep orchestration',
+  title: 'RA 1 Research Assistant One',
+  description: 'RA 1 Research Assistant One is a production-grade multi-agent research assistant with deep orchestration',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

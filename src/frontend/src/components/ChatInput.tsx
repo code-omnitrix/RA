@@ -163,7 +163,7 @@ export default function ChatInput({ onSend, disabled }: Props) {
           </button>
         </div>
         <p className="text-xs text-text-muted text-center mt-2">
-          ARIA may make mistakes. Verify important information with cited sources.
+          RA 1 may make mistakes. Verify important information with cited sources.
         </p>
       </div>
     </div>

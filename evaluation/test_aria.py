@@ -1,5 +1,5 @@
 """
-Evaluation harness for ARIA components.
+Evaluation harness for RA 1 Research Assistant One components.
 Run: pytest evaluation/ -v
 """
 from __future__ import annotations

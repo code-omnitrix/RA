@@ -1,4 +1,4 @@
-"""Abstract base for all ARIA agents."""
+"""Abstract base for all RA 1 Research Assistant One agents."""
 from __future__ import annotations
 
 from abc import ABC, abstractmethod

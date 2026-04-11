@@ -50,7 +50,7 @@ async def _run_step(step: PlanStep, context: Dict[str, Any]) -> str:
             f"Step {sid} output: {out}" for sid, out in context.items()
         )
         sys_prompt = (
-            "You are ARIA's Executor Agent completing one discrete step of a user-approved plan.\n\n"
+            "You are RA 1 Research Assistant One's Executor Agent completing one discrete step of a user-approved plan.\n\n"
             "REQUIREMENTS\n"
             "- Address exactly what the step description requests — no more, no less.\n"
             "- If prior step outputs are provided, build on them explicitly rather than repeating their content. "
