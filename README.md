@@ -6,6 +6,7 @@ A production-grade multi-agent research pipeline with a streaming Next.js fronte
 
 ## Table of Contents
 
+- [Demo](#demo)
 - [Architecture](#architecture)
 - [Agent Roles](#agent-roles)
 - [Guardrail System](#guardrail-system)
@@ -15,6 +16,12 @@ A production-grade multi-agent research pipeline with a streaming Next.js fronte
 - [Running Tests](#running-tests)
 - [Observability](#observability)
 - [Provider Compatibility](#provider-compatibility)
+
+---
+
+## Demo
+
+▶ [Watch the demo video](https://drive.google.com/file/d/1bZd1bLgVwHh5UQobzprRXdw8H51m6mw9/view?usp=sharing)
 
 ---
 
